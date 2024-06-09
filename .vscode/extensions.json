@@ -1,8 +1,7 @@
 {
-  "recommendations": [
-    "bierner.markdown-mermaid",
-    "dart-code.flutter",
-    "foxundermoon.shell-format",
-    "tomoyukim.vscode-mermaid-editor"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
